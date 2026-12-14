@@ -1,6 +1,6 @@
 # Bitcoin Tweet Sentiment Analysis
 
-*This project is the second assignment from the "Deep Learning in Text Analytics" course by Professor Stefan Lessmann, Humboldt-Universität zu Berlin.*
+*This project is the assignment from the "Deep Learning in Text Analytics" course by Professor Stefan Lessmann, Humboldt-Universität zu Berlin.*
 
 ##  Project Goal
 This project explores and compares multiple Natural Language Processing (NLP) techniques to classify the sentiment (positive/negative) of Bitcoin-related tweets. The goal is to benchmark a range of models, from simple dictionary-based methods to advanced fine-tuned transformers.
